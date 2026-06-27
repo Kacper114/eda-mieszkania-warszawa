@@ -1,0 +1,184 @@
+id,dzielnica,powierzchnia_m2,liczba_pokoi,pietro,rok_budowy,cena_pln,cena_za_m2,typ_rynku,standard,balkon,data_oferty
+M001,Bemowo,63.8,2,12,1997.0,990000,15528.0,pierwotny,dobry,nie,2026-04-16
+M002,Praga-Poludnie,64.0,2,7,1972.0,1024000,16000.0,wtorny,dobry,tak,2026-04-09
+M003,Mokotow,88.6,4,12,1969.0,1956000,22089.0,pierwotny,wysoki,nie,2026-05-08
+M004,Praga-Poludnie,44.7,1,4,1976.0,642000,14358.0,wtorny,dobry,tak,2026-05-27
+M005,Praga-Poludnie,56.0,2,8,1999.0,1002000,17901.0,pierwotny,dobry,tak,2026-05-09
+M006,Ochota,,2,10,2015.0,1150000,19502.0,pierwotny,dobry,tak,2026-03-18
+M007,Ursynow,70.1,3,1,1967.0,1014000,14460.0,wtorny,dobry,tak,2026-04-28
+M008,Bielany,74.5,3,10,1993.0,1049000,14087.0,wtorny,dobry,tak,2026-03-28
+M009,Wola,45.5,2,3,2017.0,929000,20409.0,pierwotny,dobry,tak,2026-03-12
+M010,Ochota,70.2,3,4,1998.0,1370000,19511.0,pierwotny,wysoki,tak,2026-03-03
+M011,Praga-Poludnie,41.1,1,5,1995.0,527000,12819.0,wtorny,do remontu,tak,2026-05-01
+M012,Srodmiescie,29.1,1,6,2003.0,861000,29592.0,wtorny,wysoki,tak,2026-05-02
+M013,Bemowo,64.6,3,11,1992.0,2964800,45895.0,pierwotny,dobry,tak,2026-05-04
+M014,Ursynow,28.0,1,8,1983.0,577000,20618.0,wtorny,wysoki,tak,2026-04-08
+M015,Ursynow,42.6,1,4,1976.0,650000,15253.0,wtorny,do remontu,tak,2026-03-16
+M016,Wola,85.5,4,3,2000.0,1355000,15849.0,wtorny,dobry,nie,2026-03-03
+M017,Ochota,59.0,1,7,1974.0,1042000,17670.0,wtorny,dobry,tak,2026-05-25
+M018,Bielany,55.7,2,7,1985.0,800000,14354.0,wtorny,wysoki,tak,2026-03-13
+M019,Ursynow,59.5,2,1,1984.0,834000,14011.0,wtorny,dobry,nie,2026-03-22
+M020,Bielany,49.6,2,2,1967.0,911000,18364.0,pierwotny,wysoki,tak,2026-05-25
+M021,Wola,93.0,4,12,2024.0,1594000,17137.0,wtorny,do remontu,nie,2026-05-16
+M022,Targowek,68.8,2,5,2019.0,1191000,17323.0,wtorny,wysoki,tak,2026-04-03
+M023,Wola,76.7,4,1,2019.0,1302000,16978.0,wtorny,do remontu,tak,2026-05-04
+M024,Wola,62.8,2,5,2018.0,1419000,22599.0,wtorny,wysoki,tak,2026-03-13
+M025,Mokotow,54.5,3,7,2011.0,959000,17581.0,wtorny,dobry,tak,2026-03-03
+M026,Bemowo,36.6,1,6,2008.0,524000,14300.0,wtorny,dobry,nie,2026-04-29
+M027,Targowek,43.2,1,1,2009.0,772000,17878.0,pierwotny,dobry,tak,2026-03-15
+M028,Targowek,59.8,3,8,,944000,15778.0,pierwotny,wysoki,nie,2026-03-10
+M029,Wola,63.4,3,5,1982.0,1401000,22084.0,wtorny,wysoki,tak,2026-03-11
+M030,Targowek,76.2,2,10,2004.0,901000,11830.0,wtorny,dobry,tak,2026-05-13
+M031,Ursynow,56.6,1,11,2020.0,944000,16691.0,pierwotny,dobry,tak,2026-04-21
+M032,Mokotow,38.6,1,5,1974.0,782000,20258.0,pierwotny,dobry,nie,2026-04-23
+M033,Srodmiescie,57.0,2,2,1995.0,1977000,34684.0,pierwotny,wysoki,tak,2026-04-27
+M034,Praga-Poludnie,31.0,1,5,1999.0,659000,21266.0,pierwotny,wysoki,tak,2026-05-23
+M035,Targowek,100.8,5,10,2002.0,1498000,14868.0,wtorny,wysoki,tak,2026-03-30
+M036,Ochota,54.9,2,0,1996.0,1074000,19574.0,pierwotny,dobry,tak,2026-03-13
+M037,Wola,64.8,2,8,1976.0,1391000,21475.0,pierwotny,dobry,tak,2026-04-30
+M038,Bielany,61.0,2,2,2020.0,1037000,17013.0,wtorny,wysoki,tak,2026-05-12
+M039,Wola,62.4,3,1,2021.0,1162000,18623.0,wtorny,dobry,tak,2026-04-25
+M040,Mokotow,88.4,4,5,2009.0,1727000,19537.0,wtorny,wysoki,nie,2026-04-23
+M041,Wilanow,46.1,2,2,1975.0,778000,16894.0,wtorny,do remontu,tak,2026-04-12
+M042,Bielany,76.7,3,1,1993.0,967000,12603.0,wtorny,dobry,tak,2026-05-23
+M043,Mokotow,80.6,3,4,2009.0,1716000,21285.0,wtorny,wysoki,nie,2026-04-27
+M044,Srodmiescie,55.6,2,7,1981.0,1249000,22453.0,wtorny,do remontu,tak,2026-04-09
+M045,Bielany,90.8,4,12,2004.0,1583000,17430.0,pierwotny,,nie,2026-04-08
+M046,Ochota,55.0,3,7,1972.0,811000,14754.0,wtorny,dobry,tak,2026-03-02
+M047,Srodmiescie,49.9,2,10,2010.0,909000,18234.0,wtorny,dobry,tak,2026-03-04
+M048,Wola,95.3,4,1,2018.0,1952000,20479.0,wtorny,wysoki,tak,2026-04-28
+M049,Mokotow,55.4,2,11,1965.0,1242000,22425.0,pierwotny,wysoki,nie,2026-03-01
+M050,Mokotow,61.3,3,3,1965.0,1083000,17658.0,wtorny,dobry,nie,2026-03-06
+M051,Bemowo,84.9,3,1,1971.0,1310000,15421.0,pierwotny,do remontu,tak,2026-04-19
+M052,Ochota,27.7,1,1,2003.0,461000,16658.0,pierwotny,dobry,nie,2026-05-03
+M053,Mokotow,77.3,3,2,1990.0,1534000,19852.0,wtorny,wysoki,tak,2026-04-03
+M054,Praga-Poludnie,71.3,3,3,2024.0,1055000,14797.0,pierwotny,dobry,tak,2026-05-25
+M055,Bemowo,83.0,3,5,2007.0,1229000,14802.0,wtorny,do remontu,tak,2026-05-27
+M056,Wola,49.4,2,12,1973.0,738000,14943.0,wtorny,dobry,tak,2026-04-07
+M057,Ursynow,52.9,2,2,1974.0,855000,16171.0,wtorny,dobry,tak,2026-04-23
+M058,Ursynow,78.6,3,2,2007.0,1748000,22247.0,wtorny,wysoki,tak,2026-04-08
+M059,Bielany,73.8,3,6,2009.0,1296000,17555.0,wtorny,wysoki,nie,2026-04-16
+M060,Bielany,47.0,1,1,2016.0,851000,18110.0,pierwotny,wysoki,tak,2026-03-26
+M061,Srodmiescie,70.0,3,4,1990.0,1733000,24764.0,wtorny,wysoki,tak,2026-04-30
+M062,Srodmiescie,110.8,4,10,1972.0,3147000,28407.0,pierwotny,wysoki,nie,2026-05-01
+M063,Ursynow,48.1,1,2,2008.0,953000,19806.0,pierwotny,dobry,nie,2026-05-26
+M064,Ochota,103.3,5,4,1998.0,1823000,17651.0,wtorny,dobry,nie,2026-03-08
+M065,Praga-Poludnie,32.5,1,3,2003.0,607000,18660.0,pierwotny,wysoki,tak,2026-05-29
+M066,Bielany,25.8,1,7,2000.0,430000,16653.0,wtorny,wysoki,nie,2026-04-28
+M067,Mokotow,63.4,2,6,1985.0,1359000,21448.0,wtorny,dobry,nie,2026-04-03
+M068,Targowek,168.0,3,11,1995.0,2209704,13153.0,wtorny,dobry,tak,2026-04-17
+M069,Targowek,66.1,3,0,1980.0,1011000,15293.0,pierwotny,dobry,nie,2026-04-07
+M070,Ursynow,43.4,1,9,1983.0,756000,17436.0,wtorny,dobry,tak,2026-05-28
+M071,Bemowo,67.3,4,11,1993.0,1325000,19685.0,wtorny,wysoki,tak,2026-05-12
+M072,Bielany,87.5,3,10,1991.0,1568000,17920.0,pierwotny,wysoki,nie,2026-05-06
+M073,Mokotow,37.2,1,6,2017.0,705000,18958.0,wtorny,dobry,nie,2026-03-07
+M074,Mokotow,67.3,3,3,2013.0,1470000,21852.0,wtorny,wysoki,tak,2026-03-04
+M075,Mokotow,60.2,3,9,2010.0,1282000,21300.0,wtorny,wysoki,nie,2026-05-21
+M076,Ursynow,89.3,4,6,1979.0,1348000,15097.0,wtorny,dobry,tak,2026-03-03
+M077,Ursynow,35.3,2,3,2020.0,538000,15247.0,wtorny,dobry,tak,2026-03-11
+M078,Targowek,62.2,2,5,1981.0,836000,13437.0,wtorny,dobry,nie,2026-05-12
+M079,Praga-Poludnie,46.5,1,7,2009.0,800000,17191.0,wtorny,wysoki,tak,2026-03-20
+M080,Mokotow,47.1,2,3,1995.0,1043000,22160.0,pierwotny,dobry,tak,2026-04-10
+M081,Praga-Poludnie,88.8,4,11,1986.0,1296000,14588.0,pierwotny,dobry,tak,2026-05-20
+M082,Bielany,80.1,3,11,2020.0,1338000,16712.0,pierwotny,dobry,tak,2026-03-22
+M083,Targowek,60.8,2,5,2003.0,1029000,16929.0,wtorny,wysoki,tak,2026-04-23
+M084,Ochota,85.1,4,4,2006.0,1411000,16584.0,wtorny,dobry,nie,2026-03-10
+M085,Bielany,65.6,2,0,1982.0,1116000,17020.0,pierwotny,wysoki,tak,2026-05-28
+M086,Bielany,54.8,2,10,1992.0,636000,11607.0,wtorny,do remontu,nie,2026-03-06
+M087,Srodmiescie,62.8,2,11,1990.0,1345000,21408.0,pierwotny,do remontu,,2026-03-25
+M088,Srodmiescie,53.8,2,2,1994.0,1360000,25259.0,pierwotny,wysoki,tak,2026-03-30
+M089,Bemowo,59.5,2,5,1995.0,1100000,18474.0,pierwotny,wysoki,nie,2026-04-24
+M090,Mokotow,90.4,4,1,1967.0,1970000,21786.0,pierwotny,dobry,tak,2026-03-10
+M091,Bielany,56.3,3,8,1997.0,687000,12211.0,wtorny,do remontu,tak,2026-05-29
+M092,Wola,79.9,4,1,2017.0,1500000,18782.0,wtorny,dobry,nie,2026-04-02
+M093,Ochota,84.2,3,1,2015.0,1344000,15953.0,pierwotny,dobry,tak,2026-04-04
+M094,Wola,88.1,3,1,1966.0,1951000,22136.0,pierwotny,wysoki,tak,2026-05-20
+M095,Mokotow,76.6,3,0,1981.0,1613000,21065.0,wtorny,dobry,tak,2026-04-22
+M096,Mokotow,89.4,4,2,2000.0,1438000,16085.0,wtorny,dobry,tak,2026-03-25
+M097,Srodmiescie,56.9,3,3,1974.0,1131000,19870.0,wtorny,do remontu,nie,2026-04-25
+M098,Bielany,60.4,2,3,2002.0,863000,14285.0,wtorny,dobry,nie,2026-05-08
+M099,Bielany,35.8,1,1,2022.0,507000,14162.0,wtorny,dobry,nie,2026-03-15
+M100,Mokotow,100.7,5,12,2006.0,1477000,14672.0,wtorny,dobry,tak,2026-05-22
+M101,Bemowo,89.3,4,9,2004.0,1477000,16544.0,wtorny,dobry,nie,2026-04-09
+M102,Targowek,81.0,4,5,1971.0,1189000,14688.0,pierwotny,do remontu,tak,2026-05-06
+M103,Praga-Poludnie,72.2,3,7,1986.0,1153000,15978.0,pierwotny,dobry,tak,2026-03-01
+M104,Targowek,65.2,2,9,2001.0,895000,13732.0,wtorny,dobry,tak,2026-03-12
+M105,Srodmiescie,80.2,4,11,2000.0,1706000,21282.0,wtorny,do remontu,tak,2026-05-27
+M106,Bielany,56.6,2,1,1976.0,593000,10481.0,wtorny,do remontu,nie,2026-05-26
+M107,Mokotow,55.0,2,11,2012.0,1032000,18760.0,wtorny,wysoki,nie,2026-04-01
+M108,Mokotow,52.2,1,10,2023.0,991000,18983.0,pierwotny,dobry,tak,2026-05-16
+M109,Wola,54.2,2,9,1996.0,937000,17290.0,wtorny,wysoki,tak,2026-05-15
+M110,Bemowo,87.3,3,3,1989.0,1615000,18501.0,pierwotny,wysoki,tak,2026-05-20
+M111,Ochota,44.6,1,9,2018.0,957000,21470.0,pierwotny,dobry,nie,2026-04-18
+M112,Wola,54.1,2,0,1997.0,1270000,23458.0,wtorny,wysoki,tak,2026-05-09
+M113,Bielany,70.9,3,12,1976.0,1134000,15992.0,pierwotny,do remontu,tak,2026-03-14
+M114,Bielany,56.2,2,2,1974.0,818000,14553.0,pierwotny,do remontu,tak,2026-05-22
+M115,Praga-Poludnie,53.8,2,10,1973.0,704000,13086.0,wtorny,dobry,nie,2026-05-15
+M116,Targowek,50.6,2,8,1974.0,694000,13718.0,wtorny,dobry,nie,2026-04-26
+M117,Wola,80.0,4,12,1998.0,1435000,17942.0,pierwotny,dobry,tak,2026-04-05
+M118,Mokotow,40.0,1,8,1992.0,798000,19928.0,wtorny,dobry,nie,2026-03-29
+M119,Ursynow,77.0,3,2,1998.0,1582000,20547.0,pierwotny,wysoki,nie,2026-04-22
+M120,Praga-Poludnie,86.3,4,4,1967.0,1646000,19078.0,pierwotny,dobry,tak,2026-05-25
+M121,Praga-Poludnie,79.9,3,5,1985.0,1156000,14468.0,wtorny,dobry,nie,2026-05-02
+M122,Praga-Poludnie,44.1,1,9,1989.0,606000,13753.0,wtorny,dobry,tak,2026-04-29
+M123,Wola,58.1,3,1,1975.0,983000,16918.0,wtorny,dobry,tak,2026-03-26
+M124,Ursynow,92.7,4,9,1982.0,1458000,15730.0,wtorny,dobry,tak,2026-05-25
+M125,Ursynow,67.7,2,0,1998.0,1061000,15675.0,wtorny,dobry,tak,2026-05-26
+M126,Praga-Poludnie,95.1,4,9,2002.0,1371000,14417.0,wtorny,dobry,tak,2026-04-14
+M127,Wola,93.9,4,9,1966.0,1902000,20259.0,wtorny,wysoki,nie,2026-03-10
+M128,Praga-Poludnie,58.3,2,6,1994.0,1126000,19298.0,pierwotny,dobry,tak,2026-04-22
+M129,Ochota,83.2,4,10,1992.0,1351000,16238.0,pierwotny,do remontu,nie,2026-05-02
+M130,Mokotow,42.7,2,0,2012.0,807000,18915.0,pierwotny,dobry,tak,2026-04-08
+M131,Wilanow,39.6,1,11,1994.0,818000,20636.0,pierwotny,wysoki,nie,2026-05-03
+M132,Wola,51.6,2,10,2015.0,1000000,19367.0,wtorny,dobry,nie,2026-04-28
+M133,Mokotow,81.8,3,5,1975.0,1552000,18982.0,wtorny,dobry,tak,2026-05-08
+M134,Ochota,81.8,4,3,1986.0,1394000,17031.0,pierwotny,dobry,nie,2026-05-07
+M135,Targowek,41.7,1,6,1983.0,544000,13042.0,pierwotny,do remontu,tak,2026-03-21
+M136,Praga-Poludnie,71.3,3,4,1965.0,896000,12559.0,wtorny,dobry,tak,2026-03-16
+M137,Ochota,66.8,3,9,1998.0,995000,14889.0,wtorny,do remontu,tak,2026-03-19
+M138,Bemowo,36.1,2,8,1995.0,602000,16665.0,pierwotny,dobry,tak,2026-05-07
+M139,Wola,50.3,1,1,2017.0,932000,18539.0,wtorny,dobry,nie,2026-05-22
+M140,Targowek,82.9,5,6,1988.0,1045000,12599.0,pierwotny,dobry,tak,2026-04-29
+M141,Bielany,95.1,3,0,1997.0,1276000,13415.0,pierwotny,dobry,tak,2026-04-25
+M142,Praga-Poludnie,58.6,3,9,1980.0,800000,13652.0,wtorny,dobry,tak,2026-03-25
+M143,Bielany,78.7,3,11,2001.0,1157000,14702.0,pierwotny,do remontu,nie,2026-05-15
+M144,Praga-Poludnie,54.7,2,6,2019.0,736000,13458.0,pierwotny,do remontu,tak,2026-04-22
+M145,Wola,29.1,1,1,1969.0,525000,18043.0,pierwotny,dobry,nie,2026-03-31
+M146,Mokotow,59.7,2,10,1987.0,908000,15215.0,pierwotny,dobry,nie,2026-05-19
+M147,Mokotow,22.0,1,9,2023.0,356000,16182.0,wtorny,do remontu,nie,2026-03-13
+M148,Mokotow,63.6,2,11,2025.0,1191000,18739.0,wtorny,wysoki,tak,2026-05-12
+M149,Bielany,36.4,2,7,2013.0,563000,15451.0,wtorny,dobry,tak,2026-03-20
+M150,Mokotow,80.0,4,5,1976.0,1396000,17453.0,wtorny,dobry,tak,2026-04-08
+M151,Targowek,43.0,2,6,1988.0,531000,12359.0,wtorny,dobry,nie,2026-04-03
+M152,Srodmiescie,72.7,2,12,1984.0,1606000,22104.0,wtorny,dobry,tak,2026-04-05
+M153,Bemowo,49.5,2,8,1971.0,933000,18858.0,wtorny,wysoki,tak,2026-05-16
+M154,Targowek,73.2,3,11,1988.0,922000,12594.0,wtorny,do remontu,tak,2026-04-20
+M155,Ochota,64.2,2,4,2022.0,1123000,17502.0,wtorny,do remontu,nie,2026-05-16
+M156,Wola,37.4,1,3,1999.0,614000,16396.0,wtorny,dobry,nie,2026-05-26
+M157,Wola,73.5,3,10,1988.0,1381000,18794.0,pierwotny,dobry,tak,2026-04-27
+M158,Ursynow,32.0,2,11,2024.0,573000,17907.0,pierwotny,dobry,nie,2026-05-11
+M159,Srodmiescie,87.2,4,8,1991.0,1906000,21864.0,wtorny,dobry,tak,2026-03-11
+M160,Ursynow,49.7,1,5,1987.0,714000,14364.0,pierwotny,dobry,tak,2026-03-13
+M161,Mokotow,91.4,4,1,1979.0,2371000,25932.0,wtorny,wysoki,nie,2026-05-19
+M162,Praga-Poludnie,61.0,2,6,2003.0,882000,14471.0,wtorny,dobry,tak,2026-05-26
+M163,Srodmiescie,86.7,4,1,2020.0,2692000,31041.0,wtorny,wysoki,tak,2026-05-24
+M164,Bielany,85.3,4,12,1974.0,1351000,15837.0,wtorny,dobry,nie,2026-03-06
+M165,Wola,46.9,2,9,1972.0,755000,16113.0,wtorny,do remontu,nie,2026-04-25
+M166,Wilanow,44.3,1,12,2016.0,915000,20664.0,wtorny,dobry,nie,2026-05-20
+M167,Bielany,55.5,2,1,1971.0,841000,15148.0,wtorny,dobry,tak,2026-05-05
+M168,Targowek,68.1,3,3,1992.0,840000,12332.0,pierwotny,do remontu,tak,2026-05-27
+M169,Targowek,115.6,5,0,2021.0,1541000,13326.0,pierwotny,do remontu,tak,2026-04-02
+M170,Bielany,77.6,3,8,2020.0,1474000,18990.0,wtorny,wysoki,nie,2026-05-17
+M171,Mokotow,66.0,2,10,1984.0,1569000,23787.0,pierwotny,wysoki,tak,2026-04-25
+M172,Ursynow,80.4,3,11,1984.0,1156000,14375.0,wtorny,dobry,nie,2026-03-16
+M173,Mokotow,59.1,2,12,1981.0,1180000,19955.0,wtorny,dobry,tak,2026-05-22
+M174,Mokotow,85.9,3,7,1990.0,1670000,19430.0,pierwotny,dobry,tak,2026-05-28
+M175,Praga-Poludnie,45.6,1,5,2020.0,852000,18689.0,wtorny,dobry,tak,2026-05-09
+M176,Srodmiescie,81.7,3,7,2003.0,2392000,29290.0,pierwotny,wysoki,nie,2026-04-08
+M177,Bemowo,44.2,2,2,1988.0,647000,14653.0,pierwotny,wysoki,tak,2026-03-21
+M178,Wola,27.9,1,5,2019.0,466000,16711.0,pierwotny,do remontu,tak,2026-03-27
+M179,Bemowo,65.7,3,1,2013.0,900000,13696.0,wtorny,dobry,tak,2026-04-04
+M180,Bielany,69.8,3,7,1972.0,917000,13134.0,wtorny,dobry,nie,2026-05-07
+M021,Wola,93.0,4,12,2024.0,1594000,17137.0,wtorny,do remontu,nie,2026-05-16
+M059,Bielany,73.8,3,6,2009.0,1296000,17555.0,wtorny,wysoki,nie,2026-04-16
+M102,Targowek,81.0,4,5,1971.0,1189000,14688.0,pierwotny,do remontu,tak,2026-05-06

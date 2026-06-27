@@ -1,38 +1,31 @@
-# Analiza EDA mieszkań w Warszawie
+# Analiza rynku mieszkań w Warszawie
 
-Projekt wykonany na zajęcia z zarządzania big data. Zawiera syntetyczny zbiór danych mieszkań w Warszawie oraz notebook z eksploracyjną analizą danych.
+Projekt wykonany na zajęcia 3 z eksploracyjnej analizy danych i detekcji outlierów.
 
 ## Pliki
 
-- `analiza_mieszkan_warszawa.ipynb` - główny notebook z rozwiązaniem zadania.
-- `data/warszawa_mieszkania.csv` - wygenerowany zbiór danych.
+- `analiza_mieszkan_warszawa.ipynb` - notebook z pełnym rozwiązaniem zadania.
+- `mieszkania_warszawa.csv` - dane wygenerowane skryptem z polecenia.
 - `requirements.txt` - biblioteki potrzebne do uruchomienia notebooka.
+
+## Zakres rozwiązania
+
+Notebook zawiera:
+
+- wstępną eksplorację: `shape`, `info`, `describe`, `isnull().sum()`,
+- statystyki opisowe dla ceny oraz metrażu,
+- histogramy, KDE, boxploty, countplot i heatmapę korelacji,
+- analizę zależności ceny od metrażu i dzielnicy,
+- detekcję outlierów metodami IQR, Z-score i Modified Z-score,
+- wykrycie nielogicznych lat budowy,
+- czyszczenie danych, winsoryzację i logarytmizację ceny,
+- końcowe wnioski w markdown.
 
 ## Jak uruchomić
 
-1. Pobierz repozytorium z GitHuba.
-2. Zainstaluj biblioteki:
-
 ```bash
 pip install -r requirements.txt
-```
-
-3. Uruchom Jupyter Notebook:
-
-```bash
 jupyter notebook
 ```
 
-4. Otwórz plik `analiza_mieszkan_warszawa.ipynb` i uruchom komórki od góry do dołu.
-
-## Zakres analizy
-
-Notebook obejmuje:
-
-- wczytanie i podgląd danych,
-- statystyki opisowe,
-- analizę braków danych i duplikatów,
-- histogramy, boxploty, wykres punktowy i heatmapę korelacji,
-- identyfikację wartości odstających,
-- czyszczenie danych,
-- końcowe wnioski.
+Następnie otwórz `analiza_mieszkan_warszawa.ipynb` i uruchom komórki od góry do dołu.
